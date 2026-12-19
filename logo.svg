@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-label="WinXNU Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#111C33"/>
+      <stop offset="100%" stop-color="#0D1F38"/>
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00A4EF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="armRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B3D"/>
+      <stop offset="100%" stop-color="#F25022"/>
+    </linearGradient>
+    <linearGradient id="armGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9FE018"/>
+      <stop offset="100%" stop-color="#7FBA00"/>
+    </linearGradient>
+    <linearGradient id="armBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3CC5FF"/>
+      <stop offset="100%" stop-color="#00A4EF"/>
+    </linearGradient>
+    <linearGradient id="armYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#FFB900"/>
+    </linearGradient>
+    <linearGradient id="centerTile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card background -->
+  <rect x="0" y="0" width="960" height="220" rx="22" fill="url(#bgGrad)"/>
+  <rect x="0.75" y="0.75" width="958.5" height="218.5" rx="21.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+
+  <!-- Subtle accent glow behind floating X -->
+  <ellipse cx="122" cy="110" rx="160" ry="88" fill="url(#glowGrad)"/>
+
+  <!-- Floating Windows-colored X-of-squares emblem (scaled 0.48x from 256x256 icon.svg, no rounded box) -->
+  <g transform="translate(56, 48.5) scale(0.48)">
+    <rect x="7" y="7" width="42" height="42" rx="9" fill="url(#armRed)"/>
+    <rect x="57" y="57" width="42" height="42" rx="9" fill="url(#armRed)"/>
+    <rect x="207" y="7" width="42" height="42" rx="9" fill="url(#armGreen)"/>
+    <rect x="157" y="57" width="42" height="42" rx="9" fill="url(#armGreen)"/>
+    <rect x="107" y="107" width="42" height="42" rx="9" fill="url(#centerTile)"/>
+    <rect x="57" y="157" width="42" height="42" rx="9" fill="url(#armBlue)"/>
+    <rect x="7" y="207" width="42" height="42" rx="9" fill="url(#armBlue)"/>
+    <rect x="157" y="157" width="42" height="42" rx="9" fill="url(#armYellow)"/>
+    <rect x="207" y="207" width="42" height="42" rx="9" fill="url(#armYellow)"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="216" y="102" font-family="'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="56" font-weight="700" fill="#F8FAFC" letter-spacing="-1">WinXNU</text>
+  <text x="218" y="135" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="14.5" font-weight="400" fill="#94A3B8">XNU-to-Windows Translation Kernel  ·  ARM64 → x64 JIT  ·  Rootless macOS Window Manager</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(218, 155)" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">
+    <rect x="0" y="0" width="112" height="26" rx="13" fill="#0F2744" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="56" y="17" fill="#7DD3FC" text-anchor="middle">ARM64 → x64</text>
+
+    <rect x="122" y="0" width="142" height="26" rx="13" fill="#0F2744" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="193" y="17" fill="#7DD3FC" text-anchor="middle">Sparse RW APFS</text>
+
+    <rect x="274" y="0" width="166" height="26" rx="13" fill="#0F2744" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="357" y="17" fill="#7DD3FC" text-anchor="middle">Rootless WindowServer</text>
+
+    <rect x="450" y="0" width="118" height="26" rx="13" fill="#0F2744" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="509" y="17" fill="#7DD3FC" text-anchor="middle">M6 Mac mini</text>
+  </g>
+</svg>

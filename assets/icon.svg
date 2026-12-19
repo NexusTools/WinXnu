@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="WinXNU Icon">
+  <defs>
+    <linearGradient id="armRed" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF6B3D"/>
+      <stop offset="100%" stop-color="#F25022"/>
+    </linearGradient>
+    <linearGradient id="armGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9FE018"/>
+      <stop offset="100%" stop-color="#7FBA00"/>
+    </linearGradient>
+    <linearGradient id="armBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3CC5FF"/>
+      <stop offset="100%" stop-color="#00A4EF"/>
+    </linearGradient>
+    <linearGradient id="armYellow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD54F"/>
+      <stop offset="100%" stop-color="#FFB900"/>
+    </linearGradient>
+    <linearGradient id="centerTile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#94A3B8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floating 5x5 Windows-colored squares extending outward as an X (9 tiles, 42x42, rx=9, gap=8, pitch=50) -->
+  <!-- Top-left arm: Windows Red-Orange -->
+  <rect x="7" y="7" width="42" height="42" rx="9" fill="url(#armRed)"/>
+  <rect x="57" y="57" width="42" height="42" rx="9" fill="url(#armRed)"/>
+
+  <!-- Top-right arm: Windows Green -->
+  <rect x="207" y="7" width="42" height="42" rx="9" fill="url(#armGreen)"/>
+  <rect x="157" y="57" width="42" height="42" rx="9" fill="url(#armGreen)"/>
+
+  <!-- Center junction: metallic cool-slate (crisp on both Light & Dark surfaces) -->
+  <rect x="107" y="107" width="42" height="42" rx="9" fill="url(#centerTile)"/>
+
+  <!-- Bottom-left arm: Windows Blue -->
+  <rect x="57" y="157" width="42" height="42" rx="9" fill="url(#armBlue)"/>
+  <rect x="7" y="207" width="42" height="42" rx="9" fill="url(#armBlue)"/>
+
+  <!-- Bottom-right arm: Windows Yellow -->
+  <rect x="157" y="157" width="42" height="42" rx="9" fill="url(#armYellow)"/>
+  <rect x="207" y="207" width="42" height="42" rx="9" fill="url(#armYellow)"/>
+</svg>
